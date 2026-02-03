@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* ===============================
+   THEME VARIABLES
+================================ */
+@theme {
+  --color-background: #f6f6f6;
+  --color-card: #ffffff;
+  --color-primary: #0095da;
+  --color-primary-dark: #013b82;
+  --color-muted: #f2f2f5;
+  --color-border: #d4d4d4;
+  --color-text: #000000;
+  --color-placeholder: #777777;
+  --color-helper: #aaaaaa;
+  --color-danger: #cb1e63;
+}
+
+
+/* ===============================
+   FONTS
+================================ */
+@font-face {
+  font-family: "Effra";
+  src: local("Effra"),
+    url("../assets/fonts/Effra_Std_Rg.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Effra";
+  src: local("Effra Medium"),
+    url("../assets/fonts/Effra_Std_Rg.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aktiv Grotesk Corp";
+  src: local("Aktiv Grotesk Corp Medium"),
+    url("../assets/fonts/AktivGrotesk_Trial_Md.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===============================
+   BASE STYLES
+================================ */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: "Effra", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  label[for],
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  .cursor-pointer {
+    cursor: pointer;
+  }
+}
+
+.tab-nav-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tab-nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
